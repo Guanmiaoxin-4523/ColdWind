@@ -1,3 +1,6 @@
+# LoViF 2026 Real-World All-in-One Image Restoration Challenge
+Team name:ColdWind
+
 ## Setup
 1) Create a conda environment and activate it.
 ```
@@ -49,9 +52,10 @@ python src/main.py fit --config ./configs/train_stage2.yaml
 python ./src/main.py validate --config ./configs/val.yaml 
 ```
 By default, the results will be saved to "./logs/unirestore/test". You can customize the inference detail by modifying the configuration file.The specific parameters are all consistent with those in the uploaded yaml file as mentioned above.
+- [test result](https://drive.google.com/file/d/1WtclDf07pr8qv2BOfSml4b2dbq9lP6sn/view?usp=sharing)
 
 ## Reference
-References and codes are as follows.
+The references and code snippets are as follows.
 ```
 @inproceedings{chen2025unirestore,
   title={UniRestore: Unified Perceptual and Task-Oriented Image Restoration Model Using Diffusion Prior},
